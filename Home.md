@@ -29,20 +29,19 @@ Se puede instalar como servicio del siguiente modo:
 4. Reinicia el ordenador
 
 Ejemplo de fichero xarxa.service:
-`[Unit]`
-`Description=Xarxa service`
-`After=network.target`
 
-`[Service]`
-`Type=simple`
-`User=user`
-`ExecStart=/usr/bin/node /home/user/xarxa/server.js`
-`Restart=on-failure`
+``` 
+[Unit]
+Description=Xarxa service
+After=network.target
 
-`[Install]`
-`WantedBy=multi-user.target`
+[Service]
+Type=simple
+User=user
+ExecStart=/usr/bin/node /home/user/xarxa/server.js
+Restart=on-failure
 
-
-
-
+[Install]
+WantedBy=multi-user.target
+```
 
