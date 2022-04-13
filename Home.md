@@ -9,6 +9,7 @@ Aunque este proyecto viene con un front-end preparado en la carpeta "views" (que
 
 + El proyecto ha sido compilado con la versión 17 de node. Una versión igual o superior de node sería deseable, aunque es probable que el proyecto funcione también con versiones anteriores.
 + El servidor ataca una base de datos mysql. Los datos de conexión se encuentran en la carpeta app/config. La base de datos debe existir, pero la tabla se genera automáticamente si no existe al arrancar el servidor.
++ Por defecto, el servidor utiliza el puerto 8080, así que en principio ese puerto debería estar libre para poder ejecutar la aplicación.
 
 ## Instalación
 1. Instalar un servidor mysql
@@ -44,4 +45,8 @@ Restart=on-failure
 [Install]
 WantedBy=multi-user.target
 ```
+## Como modificar el puerto de escucha
 
+El puerto de escucha del server se puede modificar estableciendo la variable de entorno PORT. Por ejemplo, se podría modificar el fichero xarxa.service (si está configurado como servicio, añadiendo la línea `Environment="PORT=8080"` en la sección "Service".
+
+No he dedicado tiempo a que este cambio sea tan sencillo de realizar en el front-end, así que en principio habría que editar el fichero http-common.js del proyecto de front-end y compilar de nuevo la web estática que se copia a la carpeta "views" del servidor.
