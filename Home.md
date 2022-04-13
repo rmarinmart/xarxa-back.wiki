@@ -16,10 +16,10 @@ Aunque este proyecto viene con un front-end preparado en la carpeta "views" (que
 3. Crear una base de datos vacía
 4. Clonar este repositorio
 5. Añadir el front-end:
- + Clonar el repositorio [pmxarxa-web](https://github.com/rmarinmart/pmxarxa-web.git)
- + Descargar dependencias con `npm i`
- + Construir la web estática con `npm run build`
- + Sustituir el contenido de la carpeta "views" del proyecto de back con el contenido de la carpeta "build" del proyecto de front
+  + Clonar el repositorio [pmxarxa-web](https://github.com/rmarinmart/pmxarxa-web.git)
+  + Descargar dependencias con `npm i`
+  + Construir la web estática con `npm run build`
+  + Sustituir el contenido de la carpeta "views" del proyecto de back con el contenido de la carpeta "build" del proyecto de front
 6. Desde la carpeta xarxa-server, arrancar con node server.js
 
 Se puede instalar como servicio del siguiente modo:
